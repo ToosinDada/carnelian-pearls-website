@@ -869,9 +869,9 @@ main { display: block; }
 .profile-value .eyebrow { color: #CDBFAE; }
 .profile-value__grid { display: grid; gap: clamp(2rem, 5vw, 4rem); }
 .profile-value__body .lead { color: #F7F4EE; }
-.check-list { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 0; }
-.check-list li { padding: 1rem 0; border-top: 1px solid #4A413B; color: #D8CDBF; }
-.check-list strong { color: #fff; }
+.profile-value .check-list { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 0; }
+.profile-value .check-list li { padding: 1rem 0; border-top: 1px solid #4A413B; color: #D8CDBF; }
+.profile-value .check-list strong { color: #fff; }
 .credentials-grid { display: grid; gap: clamp(2rem, 5vw, 4rem); }
 .credential-list { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.75rem; }
 @media (min-width: 640px) {
