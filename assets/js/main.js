@@ -122,11 +122,10 @@
 
   /* Map each category value to a tidy subject line. */
   var SUBJECTS = {
-    consulting: "Consulting enquiry",
-    partnership: "Partnership enquiry",
-    venture: "Venture Studio enquiry",
+    consulting: "Business process consulting enquiry",
+    servicenow: "ServiceNow functional advisory enquiry",
+    recovery: "Transformation assurance or recovery enquiry",
     academy: "Academy enquiry",
-    opportunity: "Opportunity enquiry",
     other: "General enquiry"
   };
 

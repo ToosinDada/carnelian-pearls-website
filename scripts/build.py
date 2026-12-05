@@ -183,7 +183,7 @@ def main():
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["title"],
               "description": p["summary"], "datePublished": p["date"].isoformat(), "author": author_ld,
               "image": f"{SITE}/assets/img/og-image.png",
-              "publisher": {"@type": "Organization", "name": "CarnelianPearls Technologies Limited", "url": SITE + "/"},
+              "publisher": {"@type": "Organization", "name": "CarnelianPearls Technologies Ltd", "url": SITE + "/"},
               "mainEntityOfPage": url}
         main_html = f'''    <article class="section post">
       <div class="container">
