@@ -192,14 +192,14 @@ def main():
           <h1>{html.escape(p["title"])}</h1>
           <div class="post-meta">
             <img class="post-meta__photo" src="../../assets/img/tosin-dada.jpg" alt="" width="720" height="720">
-            <span><a href="../../consulting/">{AUTHOR}</a><br><time datetime="{p["date"].isoformat()}">{human(p["date"])}</time> &middot; {p["minutes"]} min read</span>
+            <span><a href="../../team/tosin-dada/">{AUTHOR}</a><br><time datetime="{p["date"].isoformat()}">{human(p["date"])}</time> &middot; {p["minutes"]} min read</span>
           </div>
           <p class="lead">{html.escape(p["summary"])}</p>
 {p["body"]}
           <aside class="post-cta">
-            <p><strong>Working through something similar?</strong> I take on ServiceNow engagements directly or corp-to-corp.</p>
+            <p><strong>Working through something similar?</strong> CarnelianPearls takes on ServiceNow engagements directly or corp-to-corp.</p>
             <div class="btn-row">
-              <a class="btn btn--primary" href="../../consulting/">Work with Tosin</a>
+              <a class="btn btn--primary" href="../../contact/?topic=consulting">Work with us</a>
               <a class="btn btn--secondary" href="../">More insights</a>
             </div>
           </aside>{next_html}
@@ -227,7 +227,7 @@ def main():
         <div class="prose">
           <p class="eyebrow">Insights</p>
           <h1>Insights</h1>
-          <p class="lead">Practical notes on ServiceNow delivery from <a href="../consulting/">{AUTHOR}</a>: platform design decisions, process and requirements, and using AI in delivery without lowering standards.</p>
+          <p class="lead">Practical notes on ServiceNow delivery from <a href="../team/tosin-dada/">{AUTHOR}</a>: platform design decisions, process and requirements, and using AI in delivery without lowering standards.</p>
         </div>
 {listing}
       </div>
