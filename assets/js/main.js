@@ -122,6 +122,8 @@
 
   /* Map each category value to a tidy subject line. */
   var SUBJECTS = {
+    "ai-adoption": "AI adoption enquiry",
+    "ai-assurance": "AI agent assurance enquiry",
     consulting: "Business process consulting enquiry",
     servicenow: "ServiceNow functional advisory enquiry",
     recovery: "Transformation assurance or recovery enquiry",
