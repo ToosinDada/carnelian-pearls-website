@@ -170,7 +170,7 @@ def main():
         check_links(p, OUT)
 
     shell = load_shell()
-    author_ld = {"@type": "Person", "name": AUTHOR, "url": f"{SITE}/consulting/", "sameAs": [LINKEDIN]}
+    author_ld = {"@type": "Person", "name": AUTHOR, "url": f"{SITE}/team/tosin-dada/", "sameAs": [LINKEDIN]}
 
     for i, p in enumerate(posts):
         check_links(p, OUT)
@@ -227,7 +227,7 @@ def main():
         <div class="prose">
           <p class="eyebrow">Insights</p>
           <h1>Insights</h1>
-          <p class="lead">Practical notes on ServiceNow delivery from <a href="../team/tosin-dada/">{AUTHOR}</a>: platform design decisions, process and requirements, and using AI in delivery without lowering standards.</p>
+          <p class="lead">Perspectives from <a href="../team/tosin-dada/">{AUTHOR}</a> and CarnelianPearls on enterprise technology, business analysis, platform design, responsible AI and delivery quality. Articles by Tosin reflect her individual professional experience where noted.</p>
         </div>
 {listing}
       </div>
@@ -238,7 +238,7 @@ def main():
                         "datePublished": p["date"].isoformat()} for p in posts]}
     (OUT / "insights").mkdir(exist_ok=True)
     (OUT / "insights" / "index.html").write_text(
-        make_page(shell, 1, "Insights", "Practical notes on ServiceNow delivery from Tosin Dada, two-time ServiceNow MVP.",
+        make_page(shell, 1, "Insights", "Practical perspectives on enterprise technology, business analysis, ServiceNow delivery and responsible AI.",
                   f"{SITE}/insights/", "website", ld, index_main), encoding="utf-8")
 
     # sitemap: drop any insights entries, then add the published ones
