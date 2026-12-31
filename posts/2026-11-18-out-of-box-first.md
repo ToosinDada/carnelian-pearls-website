@@ -1,10 +1,12 @@
 ---
 title: 'Out-of-box first: keeping ServiceNow requirements on standard capability'
 date: 2026-11-18
-summary: 'Most ServiceNow customisation starts as a reasonable-sounding requirement. Here is how I challenge it, and how that kept 80% of an escalated change-management backlog on standard platform capability.'
+summary: 'Most ServiceNow customisation starts as a reasonable-sounding requirement. Here is how I challenged it in a previous professional engagement and guided requirements towards standard platform capability.'
 minutes: 5
 draft: false
 ---
+
+*This article draws on my prior professional work and does not describe a CarnelianPearls client engagement.*
 
 Almost every ServiceNow instance that has become hard to upgrade got that way one sensible decision at a time. Nobody sets out to build technical debt. A stakeholder asks for a field, a form that looks like the old one, an approval step their team has always had, and each request on its own seems harmless. Multiplied across a programme, they turn a platform that should improve with every release into one that resists it.
 
@@ -34,11 +36,11 @@ The second tool is a decision register. Programmes lose weeks to re-opening sett
 
 ## In practice
 
-I used this approach to stabilise an escalated Change Management workstream for a financial-services client. The backlog needed to become groom-ready: epics, stories, non-functional requirements, personas and dependencies. Alongside that, I authored workflows for Minor, Standard, Significant and Major changes and an out-of-box versus new-field matrix covering the requirements.
+In a previous consulting role, I used this approach to help stabilise an escalated Change Management workstream for a financial-services client. The backlog needed to become groom-ready: epics, stories, non-functional requirements, personas and dependencies. Alongside that, I authored workflows for Minor, Standard, Significant and Major changes and an out-of-box versus new-field matrix covering the requirements.
 
-The result was that 80% of requirements were directed toward standard platform capability. The remaining 20% were deliberate, documented extensions, each with a reason someone could point to.
+The result was that requirements were directed towards standard platform capability wherever it met the need. Necessary extensions were deliberate and documented, each with a reason someone could point to.
 
-<!-- [Tosin: add a sentence or two here on what the remaining 20% were, or what convinced the stakeholders, if you can share it without identifying the client.] -->
+
 
 ## When custom is the right answer
 
